@@ -7,14 +7,15 @@
     <title>Document</title>
 </head>
 <body>
-    <button name="opcion1" class="botonMenu">Boton 1</button>
-    <button name="opcion2" class="botonMenu">Boton 2</button>
-    <button name="opcion3" class="botonMenu">Boton 3</button>
+    <!--data acccion muestra cual es cada gimnasio -->
+    <button name="opcion1" class="botonMenu" data-action="gimnasio1">Boton 1</button>
+    <button name="opcion2" class="botonMenu" data-action="gimnasio2">Boton 2</button>
+    <button name="opcion3" class="botonMenu" data-action="gimnasio3">Boton 3</button>
     
     <div id="formularioDiv" class="contenedor">
         <button name="quitar" id="botonQuitar" class="botonQuitar">X</button>
         <form action="">
-            <p>Título</p>
+            <p id="gym"></p>
             <label for="nombre"></label>
             <input type="text" name="nombre" id="nombre">
             
