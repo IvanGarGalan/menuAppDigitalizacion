@@ -1,17 +1,19 @@
 
-let boton = document.getElementById("boton1")
+let botones = document.querySelectorAll('.botonMenu')
 let botonQuitar = document.getElementById('botonQuitar')
 
-boton.addEventListener("click",mostrarMenu)
+//array que le da cada boton la funcion de mostrar el menu
+botones.forEach(boton =>{
+    boton.addEventListener('click',mostrarMenu)
+})
+
 botonQuitar.addEventListener('click',quitarMenu)
 document.addEventListener("DOMContentLoaded",quitarMenu)
 
 //funcion que hace el menu visible
 function mostrarMenu(){
     formulario = document.getElementById('formularioDiv')
-    //let boton = document.getElementById("boton1")
-    console.log("Hola mundo")
-    //para que el formulario aparezca y desaparezca
+    //para que el formulario aparezca
     formulario.style.visibility = "visible"
 }
 //funcion que hace el menu invisible
