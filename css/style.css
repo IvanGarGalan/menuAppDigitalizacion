@@ -8,14 +8,40 @@ i::before{
     background: transparent;
 }
 
-.mapaEjemplo{}
+.mapaGimnasio{
+    position: relative;
+    display: inline-block;
+}
+
+.mapaEjemplo{
+    display: block;
+    width: 100%;
+    pointer-events: none; /* la imagen ignora los clics */
+}
+
+button[data-action="gimnasio1"] {
+    top: 20%;
+    left: 30%;
+}
+
+button[data-action="gimnasio2"] {
+    top: 50%;
+    left: 60%;
+}
+
+button[data-action="gimnasio3"] {
+    top: 70%;
+    left: 45%;
+}
 
 .botonMenu{
+    position: absolute;
     background-color: transparent;
     border-color: transparent;
     /*Para la creacion del mayor icono al poner el cursor encima*/
     transition-duration: 0.4ms;
     z-index: 1;
+    cursor: pointer;
 }
 
 .botonQuitar{

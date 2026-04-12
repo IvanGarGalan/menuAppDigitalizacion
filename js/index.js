@@ -20,7 +20,6 @@ botones.forEach(boton =>{
 })
 
 botonQuitar.addEventListener('click',quitarMenu)
-document.addEventListener("DOMContentLoaded",quitarMenu)
 
 //funcion que hace el menu visible
 function mostrarMenu(gimnasio){
@@ -36,3 +35,5 @@ function quitarMenu(){
     formulario.style.visibility = 'hidden'
   
 }
+
+quitarMenu()
