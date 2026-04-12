@@ -29,10 +29,24 @@
         </button>
         <form action="">
             <p id="gym"></p>
-            <label for="nombre"></label>
+            <label for="nombre">Nombre de la reserva</label>
             <input type="text" name="nombre" id="nombre">
+            <label for="actividad"></label>
+            <select name="Actividades" id="actividad">
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+            </select>
+            <label for="numeroPersonas"></label>
+            <input type="number" name="numeroPersonas" id="numeroPersonas" min="1" max="9">
+            <label for="fecha"></label>
+            <input type="date" id="fecha">
+            <label for="horario"></label>
+            <input type="time" id="horario">
+
             
-            <input type="submit" value="Registrar">
+            <input type="submit" value="Registrar Evento">
         </form>
     </div>
     

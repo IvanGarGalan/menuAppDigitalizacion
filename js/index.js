@@ -2,7 +2,7 @@
 const gimnasios = {
     gimnasio1: () => ({id : 1,nombre : 'Gimnasio1',ciudad: 'Talavera de LA Reina',actividades: []}),//objeto con todos los datos
     gimnasio2: () => ({id : 1,nombre : 'Gimnasio2',ciudad: 'Talavera de LA Reina',actividades: []}),
-    gimnasio3: () => ({id : 3,nombre : 'Gimnasio3',ciudad: 'Talavera de LA Reina',actividades: []}),
+    gimnasio3: () => ({id : 3,nombre : 'Basic Fit',ciudad: 'Talavera de LA Reina',actividades: []}),
 }
 
 let botones = document.querySelectorAll('.botonMenu')
