@@ -15,6 +15,7 @@ i::before{
     border-color: transparent;
     /*Para la creacion del mayor icono al poner el cursor encima*/
     transition-duration: 0.4ms;
+    z-index: 1;
 }
 
 .botonQuitar{
