@@ -1,8 +1,8 @@
 //objeto con todos los gimnasios
 const gimnasios = {
-    gimnasio1: () => ({id : 1,nombre : 'Gimnasio1',ciudad: 'Talavera de LA Reina',actividades: []}),//objeto con todos los datos
-    gimnasio2: () => ({id : 1,nombre : 'Gimnasio2',ciudad: 'Talavera de LA Reina',actividades: []}),
-    gimnasio3: () => ({id : 3,nombre : 'Basic Fit',ciudad: 'Talavera de LA Reina',actividades: []}),
+    gimnasio1: () => ({id : 1,nombre : 'Polideportivo',ciudad: 'Talavera de La Reina',actividades: ['Natación', 'Baloncesto', 'Fútbol Sala', 'Atletismo', 'Balonmano']}),//objeto con todos los datos
+    gimnasio2: () => ({id : 1,nombre : 'Thunderbox',ciudad: 'Talavera de La Reina',actividades: ['Boxeo', 'Muay Thai', 'MMA', 'Kickboxing', 'CrossFit']}),
+    gimnasio3: () => ({id : 3,nombre : 'Basic Fit',ciudad: 'Talavera de La Reina',actividades: ['Musculación', 'Yoga', 'Pilates', 'Spinning', 'Zumba']}),
 }
 
 let botones = document.querySelectorAll('.botonMenu')
@@ -28,6 +28,16 @@ function mostrarMenu(gimnasio){
     //para que el formulario aparezca
     formulario.style.visibility = "visible"
     titulo.textContent = gimnasio.nombre
+    //para poner las opciones del select
+    let select = document.getElementById('actividad')
+    //cada vez que se elige uno nuevo,se borra
+    select.innerHTML = ''
+    gimnasio.actividades.forEach(actividad =>{
+        let opcion = document.createElement('option')
+        opcion.value = actividad
+        opcion.textContent = actividad
+        select.appendChild(opcion)
+    })
 }
 //funcion que hace el menu invisible
 function quitarMenu(){
