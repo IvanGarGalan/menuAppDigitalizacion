@@ -4,17 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css">
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.css">
     <title>Document</title>
 </head>
 <body>
-    <!--data acccion muestra cual es cada gimnasio -->
-    <button name="opcion1" class="botonMenu" data-action="gimnasio1">Boton 1</button>
-    <button name="opcion2" class="botonMenu" data-action="gimnasio2">Boton 2</button>
-    <button name="opcion3" class="botonMenu" data-action="gimnasio3">Boton 3</button>
+    <div class="mapaGimnasio">
+        <img src="./assets/media/images/mapaEjemplo.png" alt="" srcset="" class="mapaEjemplo">
+        <!--data acccion muestra cual es cada gimnasio -->
+        <button name="opcion1" class="botonMenu" data-action="gimnasio1">
+            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>
+        </button>
+        <button name="opcion2" class="botonMenu" data-action="gimnasio2">
+            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>   
+        </button>
+        <button name="opcion3" class="botonMenu" data-action="gimnasio3">
+            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>  
+        </button>
+
+    </div>
     
     <div id="formularioDiv" class="contenedor">
-        <button name="quitar" id="botonQuitar" class="botonQuitar">X</button>
+        <button name="quitar" id="botonQuitar" class="botonQuitar">
+            <i class="fa-solid fa-xmark" style="color: rgb(255, 0, 59);"></i>
+        </button>
         <form action="">
             <p id="gym"></p>
             <label for="nombre"></label>

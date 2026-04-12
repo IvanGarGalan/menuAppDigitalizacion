@@ -3,6 +3,22 @@
     visibility: visible;
 }
 
+/*Para hacer el boton de Fontawesome transparente*/
+i::before{
+    background: transparent;
+}
+
+.mapaEjemplo{}
+
+.botonMenu{
+    background-color: transparent;
+    border-color: transparent;
+    /*Para la creacion del mayor icono al poner el cursor encima*/
+    transition-duration: 0.4ms;
+}
+
 .botonQuitar{
-    background-color: red;
+    background-color: transparent;
+    border-color: transparent;
+
 }
