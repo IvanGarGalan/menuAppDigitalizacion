@@ -1,6 +1,17 @@
 .contenedor{
     border:2px solid black;
     visibility: visible;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 30px;
+    gap: 30px;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
 }
 
 /*Para hacer el boton de Fontawesome transparente*/
@@ -20,18 +31,18 @@ i::before{
 }
 
 button[data-action="gimnasio1"] {
-    top: 20%;
-    left: 30%;
+    top: 10%;
+    left: -10%;
 }
 
 button[data-action="gimnasio2"] {
     top: 50%;
-    left: 60%;
+    left: 10%;
 }
 
 button[data-action="gimnasio3"] {
-    top: 70%;
-    left: 45%;
+    top: 40%;
+    left: 25%;
 }
 
 .botonMenu{
@@ -41,15 +52,64 @@ button[data-action="gimnasio3"] {
     /*Para la creacion del mayor icono al poner el cursor encima*/
     transition-duration: 0.4ms;
     z-index: 1;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
     cursor: pointer;
+    padding: 0;
 }
 
 .botonQuitar{
-    background-color: transparent;
-    border-color: transparent;
-
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1;
 }
 
-.formularioDiv{
-    
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Cada fila del formulario */
+#formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Cada label + input en una línea */
+#formulario label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#formulario input,
+#formulario select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Botón submit */
+#formulario input[type="submit"] {
+    background-color: rgb(225, 100, 34);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#formulario input[type="submit"]:hover {
+    background-color: rgb(200, 80, 20);
 }

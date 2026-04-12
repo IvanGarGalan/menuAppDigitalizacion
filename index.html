@@ -5,53 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./assets/fontawesome/css/all.css">
-    <title>Document</title>
+    <title>Reserva</title>
 </head>
 <body>
-    <div class="mapaGimnasio">
-        <img src="./assets/media/images/mapaEjemplo.png" alt="" srcset="" class="mapaEjemplo">
+    <main class="main">
+        <div class="mapaGimnasio">
+            <img src="./assets/media/images/mapaEjemplo.png" alt="" srcset="" class="mapaEjemplo">
         <!--data acccion muestra cual es cada gimnasio -->
-        <button name="opcion1" class="botonMenu" data-action="gimnasio1">
-            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>
-        </button>
-        <button name="opcion2" class="botonMenu" data-action="gimnasio2">
-            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>   
-        </button>
-        <button name="opcion3" class="botonMenu" data-action="gimnasio3">
-            <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>  
-        </button>
-
-    </div>
+            <button name="opcion1" class="botonMenu" data-action="gimnasio1">
+                <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>
+            </button>
+            <button name="opcion2" class="botonMenu" data-action="gimnasio2">
+                <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>   
+            </button>
+            <button name="opcion3" class="botonMenu" data-action="gimnasio3">
+                <i class="fa-solid fa-location-dot fa-xl" style="color: rgb(225, 100, 34);"></i>  
+            </button>
+        </div>
     
-    <div id="formularioDiv" class="contenedor">
-        <button name="quitar" id="botonQuitar" class="botonQuitar">
-            <i class="fa-solid fa-xmark" style="color: rgb(255, 0, 59);"></i>
-        </button>
-        <form action="">
-            <p id="gym"></p>
-            <label for="nombre">Nombre de la reserva</label>
-            <input type="text" name="nombre" id="nombre">
-            <label for="actividad"></label>
-            <select name="Actividades" id="actividad">
-                <option value=""></option>
-                <option value=""></option>
-                <option value=""></option>
-                <option value=""></option>
-            </select>
-            <label for="numeroPersonas"></label>
-            <input type="number" name="numeroPersonas" id="numeroPersonas" min="1" max="9">
-            <label for="fecha"></label>
-            <input type="date" id="fecha">
-            <label for="horario"></label>
-            <input type="time" id="horario">
+        <div id="formularioDiv" class="contenedor">
+            <button name="quitar" id="botonQuitar" class="botonQuitar">
+                <i class="fa-solid fa-xmark" style="color: rgb(255, 0, 59);"></i>
+            </button>
+            <form action="" id="formulario">
+                <p id="gym"></p>
+                <label for="nombre">Nombre de la reserva</label>
+                <input type="text" name="nombre" id="nombre">
+                <label for="actividad">Actividades</label>
+                <select name="Actividades" id="actividad">
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                </select>
+                <label for="numeroPersonas">Número de personas</label>
+                <input type="number" name="numeroPersonas" id="numeroPersonas" min="1" max="9">
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha">
+                <label for="horario">Horario</label>
+                <input type="time" id="horario">
 
             
-            <input type="submit" value="Registrar Evento">
-        </form>
-    </div>
+                <input type="submit" value="Registrar Evento">
+            </form>
+        </div>
     
-    
-    
+    </main>    
     <script src="./js/index.js"></script>
 </body>
 </html>
