@@ -1,49 +1,46 @@
 //objeto con todos los gimnasios
 const gimnasios = {
-    gimnasio1: () => ({id : 1,nombre : 'Polideportivo',ciudad: 'Talavera de La Reina',actividades: ['Natación', 'Baloncesto', 'Fútbol Sala', 'Atletismo', 'Balonmano']}),//objeto con todos los datos
-    gimnasio2: () => ({id : 1,nombre : 'Thunderbox',ciudad: 'Talavera de La Reina',actividades: ['Boxeo', 'Muay Thai', 'MMA', 'Kickboxing', 'CrossFit']}),
-    gimnasio3: () => ({id : 3,nombre : 'Basic Fit',ciudad: 'Talavera de La Reina',actividades: ['Musculación', 'Yoga', 'Pilates', 'Spinning', 'Zumba']}),
+  gimnasio1: () => ({ id: 1, nombre: 'Polideportivo', ciudad: 'Talavera de La Reina', actividades: ['Natación', 'Baloncesto', 'Fútbol Sala', 'Atletismo', 'Balonmano'] }),
+  gimnasio2: () => ({ id: 2, nombre: 'Thunderbox', ciudad: 'Talavera de La Reina', actividades: ['Boxeo', 'Muay Thai', 'MMA', 'Kickboxing', 'CrossFit'] }),
+  gimnasio3: () => ({ id: 3, nombre: 'Basic Fit', ciudad: 'Talavera de La Reina', actividades: ['Musculación', 'Yoga', 'Pilates', 'Spinning', 'Zumba'] }),
 }
 
 let botones = document.querySelectorAll('.botonMenu')
 let botonQuitar = document.getElementById('botonQuitar')
 let titulo = document.getElementById('gym')
+let formulario = document.getElementById('formularioDiv')
 
-//array que le da cada boton la funcion de mostrar el menu segun el gimnasio elegido
-botones.forEach(boton =>{
-    boton.addEventListener('click',function(){
-        let botonElegido = this.dataset.action
-        let datosGimnasio = gimnasios[botonElegido]()
-        mostrarMenu(datosGimnasio)
-
-    })
+botones.forEach(boton => {
+  boton.addEventListener('click', function () {
+    let botonElegido = this.dataset.action
+    let datosGimnasio = gimnasios[botonElegido]()
+    mostrarMenu(datosGimnasio)
+  })
 })
 
-botonQuitar.addEventListener('click',quitarMenu)
+botonQuitar.addEventListener('click', quitarMenu)
 
-//funcion que hace el menu visible
-function mostrarMenu(gimnasio){
-    console.log(gimnasio.nombre)
-    formulario = document.getElementById('formularioDiv')
-    //para que el formulario aparezca
-    formulario.style.visibility = "visible"
-    titulo.textContent = gimnasio.nombre
-    //para poner las opciones del select
-    let select = document.getElementById('actividad')
-    //cada vez que se elige uno nuevo,se borra
-    select.innerHTML = ''
-    gimnasio.actividades.forEach(actividad =>{
-        let opcion = document.createElement('option')
-        opcion.value = actividad
-        opcion.textContent = actividad
-        select.appendChild(opcion)
-    })
+function mostrarMenu(gimnasio) {
+  // Reinicia la animación si ya estaba visible
+  formulario.classList.remove('visible')
+  void formulario.offsetWidth // fuerza reflow para reiniciar el keyframe
+
+  titulo.textContent = gimnasio.nombre
+
+  let select = document.getElementById('actividad')
+  select.innerHTML = ''
+  gimnasio.actividades.forEach(actividad => {
+    let opcion = document.createElement('option')
+    opcion.value = actividad
+    opcion.textContent = actividad
+    select.appendChild(opcion)
+  })
+
+  formulario.classList.add('visible')
 }
-//funcion que hace el menu invisible
-function quitarMenu(){
-    formulario = document.getElementById('formularioDiv')
-    formulario.style.visibility = 'hidden'
-  
+
+function quitarMenu() {
+  formulario.classList.remove('visible')
 }
 
 quitarMenu()

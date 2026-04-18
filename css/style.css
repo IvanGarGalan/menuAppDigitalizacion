@@ -1,3 +1,7 @@
+body{
+     background: #1a1a2e;
+}
+
 .contenedor{
     border:2px solid black;
     visibility: visible;
@@ -112,4 +116,163 @@ button[data-action="gimnasio3"] {
 
 #formulario input[type="submit"]:hover {
     background-color: rgb(200, 80, 20);
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #1a1a2e;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  border-bottom: 2px solid #e16422;
+}
+
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-icon {
+  width: 36px; height: 36px;
+  background: #e16422; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+}
+.logo-text { font-size: 20px; font-weight: 700; color: white; letter-spacing: 1px; }
+.logo-text span { color: #e16422; }
+
+header nav { display: flex; align-items: center; gap: 1.5rem; }
+header nav a { color: #ccc; text-decoration: none; font-size: 14px; transition: color 0.2s; }
+header nav a:hover { color: #e16422; }
+.nav-btn {
+  background: #e16422 !important; color: white !important;
+  padding: 6px 16px; border-radius: 6px; font-size: 13px; font-weight: 600;
+}
+.user-avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: #e16422; color: white;
+  font-size: 13px; font-weight: 600;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #1a1a2e;
+  color: #aaa;
+  padding: 2rem;
+  border-top: 2px solid #e16422;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+.footer-brand p { font-size: 13px; line-height: 1.6; margin-top: 0.5rem; color: #888; }
+.footer-logo { font-size: 16px; font-weight: 700; color: white; }
+.footer-logo span { color: #e16422; }
+.footer-col h4 {
+  font-size: 11px; font-weight: 600; letter-spacing: 1px;
+  text-transform: uppercase; color: #e16422; margin-bottom: 0.75rem;
+}
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.footer-col ul li a { color: #888; text-decoration: none; font-size: 13px; transition: color 0.2s; }
+.footer-col ul li a:hover { color: white; }
+.footer-bottom {
+  border-top: 0.5px solid #333;
+  padding-top: 1rem;
+  font-size: 12px; color: #555;
+}
+
+/* ===== FORMULARIO ===== */
+#formularioDiv {
+  background: #1a1a2e;
+  border-top: 2px solid #e16422;
+  border-bottom: 2px solid #e16422;
+  padding: 2rem;
+  color: #aaa;
+}
+
+#formularioDiv label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #e16422;
+  margin-bottom: 0.4rem;
+  margin-top: 1rem;
+}
+
+#formularioDiv input,
+#formularioDiv select {
+  width: 100%;
+  background: #12122099;
+  border: 0.5px solid #333;
+  border-radius: 6px;
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#formularioDiv input:focus,
+#formularioDiv select:focus {
+  border-color: #e16422;
+}
+
+#formularioDiv select option {
+  background: #1a1a2e;
+  color: white;
+}
+
+#formularioDiv #gym {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+#formularioDiv input[type="submit"] {
+  margin-top: 1.5rem;
+  background: #e16422;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#formularioDiv input[type="submit"]:hover {
+  background: #c9571e;
+}
+
+#botonQuitar {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  float: right;
+}
+
+/* ===== ANIMACIÓN FORMULARIO ===== */
+#formularioDiv {
+  display: none;
+  animation: slideIn 0.4s ease forwards;
+}
+
+#formularioDiv.visible {
+  display: block;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
